@@ -3,4 +3,7 @@
 実行コマンド  
 ~/workspace/osbook/devenv/run_qemu.sh ~/workspace/edk2/Build/MikanLoaderX64/DEBUG_CLANG38/X64/Loader.efi
 
+ディスクの中身見る
+xxd disk.img | less
+
 p61~
