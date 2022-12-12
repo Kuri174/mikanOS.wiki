@@ -6,7 +6,7 @@
 ディスクの中身見る
 xxd disk.img | less
 
-vim
-nano
+エディタコマンド  
+nano -wlimv
 
 p61~
