@@ -6,4 +6,7 @@
 ディスクの中身見る
 xxd disk.img | less
 
+vim
+nano
+
 p61~
