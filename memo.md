@@ -21,6 +21,8 @@ lld-link /subsystem:efi_application /entry:EfiMain /out:hello.efi hello.o
 $HOME/osbook/devenv/run_qemu.sh hello.efi
 
 
-~/workspace/osbook/devenv/run_qemu.sh ~/workspace/edk2/Build/MikanLoaderX64/DEBUG_CLANG38/X64/Loader.efi
+----------------------------
 
-nano -wlimv
+
+
+
