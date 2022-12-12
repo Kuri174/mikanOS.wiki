@@ -9,4 +9,6 @@ xxd disk.img | less
 エディタコマンド  
 nano -wlimv
 
+~/workspace/mikanosで`git checkout tag`名  
+
 p61~
