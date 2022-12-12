@@ -2,9 +2,9 @@
 
 実行コマンド  
 p51付近  
-`source edksetup.sh`
-`cd ~/workspace/edk2`
-`build`
+`source edksetup.sh`  
+`cd ~/workspace/edk2`  
+`build`  
 `~/workspace/osbook/devenv/run_qemu.sh ~/workspace/edk2/Build/MikanLoaderX64/DEBUG_CLANG38/X64/Loader.efi`
 
 ディスクの中身見る
